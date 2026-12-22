@@ -1,344 +1,60 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vidhan Saxena | Portfolio</title>
-    <!-- Tailwind CSS CDN for styling -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vidhan Saxena — Full-Stack Developer portfolio. Python, FastAPI, SQL, JavaScript and responsive web development.">
+<title>Vidhan Saxena | Full-Stack Developer</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--text:#edf3ff;--muted:#aab6cc;--cyan:#67e8f9;--violet:#a78bfa;--line:rgba(190,205,235,.15);--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 5%,#123047 0,transparent 24%),radial-gradient(circle at 8% 35%,#241d49 0,transparent 25%),var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;font-size:18px}.brand span{color:var(--cyan)}nav{display:flex;gap:22px}nav a{font-size:13px;color:var(--muted)}nav a:hover{color:var(--cyan)}
+.hero{padding:90px 0 75px;display:grid;grid-template-columns:1.45fr .8fr;gap:50px;align-items:center}.eyebrow,.kicker{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--cyan);font-weight:800}.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.06;letter-spacing:-2.5px;margin:15px 0}.hero h1 span{background:linear-gradient(90deg,var(--cyan),var(--violet));background-clip:text;-webkit-background-clip:text;color:transparent}.lead{font-size:18px;color:var(--muted);max-width:670px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.btn{padding:11px 17px;border:1px solid var(--line);border-radius:9px;font-size:14px;font-weight:750;display:inline-block}.btn.primary{background:var(--cyan);color:#07111d;border-color:var(--cyan)}.btn:hover{transform:translateY(-2px)}.profile{background:linear-gradient(145deg,#192742,#11192c);border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 24px 65px #0004}.profile-photo{width:132px;height:132px;object-fit:cover;object-position:center 18%;border-radius:50%;display:block;margin:0 0 17px;border:3px solid rgba(103,232,249,.8);box-shadow:0 12px 35px rgba(0,0,0,.35)}.profile h3{margin:0}.profile p{color:var(--muted);font-size:14px;margin:3px 0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}.facts div{background:#ffffff08;border:1px solid var(--line);border-radius:10px;padding:11px}.facts b{display:block;font-size:13px}.facts small{color:var(--muted)}
+section{padding:62px 0;border-top:1px solid var(--line)}.heading{margin-bottom:26px}.heading h2{font-size:clamp(28px,4vw,38px);letter-spacing:-1px;margin:4px 0}.heading p{color:var(--muted);margin:0;max-width:700px}.about{display:grid;grid-template-columns:1.2fr .8fr;gap:30px}.about p{color:var(--muted);margin-top:0}.note,.skill,.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:20px}.note strong{color:var(--cyan)}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.skill h3{font-size:15px;margin:0 0 10px}.skill p{font-size:13px;color:var(--muted);margin:0}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.card .type{font-size:11px;color:var(--cyan);letter-spacing:1.5px;text-transform:uppercase;font-weight:800}.card h3{font-size:19px;margin:7px 0}.card p{font-size:14px;color:var(--muted);margin:0 0 14px}.chips{display:flex;flex-wrap:wrap;gap:7px}.chips span{font-size:11px;background:#a78bfa18;color:#d8ccff;padding:5px 8px;border-radius:6px}
+.timeline{border-left:1px solid #67e8f966;margin-left:8px;padding-left:23px;display:grid;gap:22px}.entry{position:relative}.entry:before{content:"";position:absolute;left:-29px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px #67e8f91c}.entry h3{font-size:16px;margin:0}.meta{font-size:13px;color:var(--violet);font-weight:700}.entry p,.entry li{font-size:14px;color:var(--muted)}.entry ul{padding-left:18px;margin:7px 0}.education{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.education h3{font-size:15px;margin:0}.education p{font-size:13px;color:var(--muted);margin:4px 0}.contact{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:26px;border:1px solid #67e8f944;background:linear-gradient(110deg,#67e8f910,#a78bfa12);border-radius:17px}.contact p{color:var(--muted);margin:5px 0 0}.contact-links{display:flex;flex-wrap:wrap;gap:9px}.contact-links a{font-size:13px;border:1px solid var(--line);border-radius:8px;padding:9px 11px}footer{text-align:center;color:var(--muted);font-size:12px;padding:25px}
+@media(max-width:780px){.hero,.about{grid-template-columns:1fr}.hero{padding:60px 0 45px;gap:28px}.skills{grid-template-columns:repeat(2,1fr)}nav{gap:12px}nav a{font-size:11px}.contact{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,var(--max))}nav{display:none}.projects,.education,.skills{grid-template-columns:1fr}.hero h1{letter-spacing:-1.5px}.lead{font-size:16px}}
+</style>
 </head>
-<body class="bg-gray-900 text-gray-100 font-sans antialiased selection:bg-blue-500 selection:text-white">
-
-    <!-- Navigation Header -->
-    <nav class="fixed w-full bg-gray-900/90 backdrop-blur border-b border-gray-800 z-50">
-        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
-            <a href="#" class="text-xl font-bold bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent">
-                Vidhan Saxena
-            </a>
-            <div class="space-x-6 text-sm font-medium text-gray-300">
-                <a href="#about" class="hover:text-blue-400 transition">About</a>
-                <a href="#skills" class="hover:text-blue-400 transition">Skills</a>
-                <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
-                <a href="#experience" class="hover:text-blue-400 transition">Experience</a>
-		<a href="#education" class="hover:text-blue-400 transition">Education</a>
-                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="about" class="pt-32 pb-20 px-4 max-w-6xl mx-auto flex flex-col items-start justify-center min-h-screen">
-	<!-- Project Image Card -->
-<div class="overflow-hidden rounded-xl border border-gray-700 max-w-lg">
-  <img 
-    src="PHOTO.jpeg" 
-    alt="Profile Pic Preview" 
-    class="w-full h-64 object-cover hover:scale-105 transition-transform duration-300"
-    loading="lazy"
-  >
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">VIDHAN<span>.</span></a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<div class="wrap hero" id="home">
+<div><div class="eyebrow">Full-Stack Developer · Open to Opportunities</div><h1>Hi, I'm Vidhan<br><span>Saxena.</span></h1><p class="lead">I build responsive web experiences and practical backend solutions using Python, FastAPI, SQL and JavaScript. I enjoy turning real-world problems into reliable, data-driven applications.</p><div class="actions"><a class="btn primary" href="#projects">Explore My Work ↓</a><a class="btn" href="mailto:Vidhansaxena480@gmail.com">Contact Me</a><a class="btn" href="https://github.com/vidhansaxena9-crypto" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+<aside class="profile"><img class="profile-photo" src="PHOTO.jpeg" alt="Portrait of Vidhan Saxena"><h3>Vidhan Saxena</h3><p>Full-Stack Developer</p><p>Pilibhit, Uttar Pradesh, India</p><div class="facts"><div><b>Core focus</b><small>Web development</small></div><div><b>Backend</b><small>Python · FastAPI</small></div><div><b>Databases</b><small>MySQL · PostgreSQL</small></div><div><b>Education</b><small>B.Tech CSE · 2028</small></div></div></aside>
 </div>
-        <span class="text-blue-400 font-semibold tracking-wide uppercase text-sm mb-2">Hello, world! I'm</span>
-        <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-4">Vidhan Saxena.</h1>
-        <h2 class="text-3xl md:text-5xl font-bold text-gray-400 mb-6">Full-Stack Developer & UI/UX Specialist.</h2>
-        <p class="text-gray-400 text-lg max-w-2xl mb-8 leading-relaxed">
-            Innovative Computer Science Engineering student specialized in building high-performance web applications, 
-            backend data architectures, and intuitive digital interfaces.
-        </p>
-        <div class="flex flex-wrap gap-4">
-            <a href="#projects" class="bg-blue-600 hover:bg-blue-700 text-white font-medium px-6 py-3 rounded-lg transition shadow-lg shadow-blue-500/25">
-                View My Work
-            </a>
-            <a href="#contact" class="border border-gray-700 hover:border-gray-500 text-gray-300 font-medium px-6 py-3 rounded-lg transition">
-                Get In Touch
-            </a>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="py-20 bg-gray-800/50">
-        <div class="max-w-6xl mx-auto px-4">
-            <h2 class="text-3xl font-bold text-white mb-12 border-l-4 border-blue-500 pl-4">Technical Expertise</h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Skill Card 1 -->
-                <div class="bg-gray-900 border border-gray-800 p-6 rounded-xl">
-                    <div class="w-12 h-12 bg-blue-500/10 text-blue-400 rounded-lg flex items-center justify-center mb-4 text-xl">
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Languages & Fundamentals</h3>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">C</span>
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">C++</span>
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">Java</span>
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">Python</span>
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">JavaScript</span>
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">DSA</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">ARTIFITIAL INTELLIGENCE</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">MACHINE LEARNING</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">UI / UX DESIGNX</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">SQL</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">MYSQL</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">AWS</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">AZURE</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">CLAUDE</span>
-                    </div>
-                </div>
-
-			
-		
-
-                <!-- Skill Card 2 -->
-                <div class="bg-gray-900 border border-gray-800 p-6 rounded-xl">
-                    <div class="w-12 h-12 bg-indigo-500/10 text-indigo-400 rounded-lg flex items-center justify-center mb-4 text-xl">
-                        <i class="fa-solid fa-layer-group"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Frontend & UI/UX</h3>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">TYPESCRIPT / CSS3</span>
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">JAVASCRIPT ES6+</span>
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">PYTHON</span>
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">HTML5 & CSS3</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">POSTGRE SQL</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">REACT.JS</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">NEXT.JS</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">VERCEL AI SDK</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">LANGCHAIN.JS</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">FASTAPI</span>
-			
-			
-                    </div>
-                </div>
-
-                <!-- Skill Card 3 -->
-                <div class="bg-gray-900 border border-gray-800 p-6 rounded-xl">
-                    <div class="w-12 h-12 bg-emerald-500/10 text-emerald-400 rounded-lg flex items-center justify-center mb-4 text-xl">
-                        <i class="fa-solid fa-server"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Backend & Infrastructure</h3>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">FastAPI</span>
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">Scrapy / Playwright</span>
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">Celery / Redis</span>
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">MySQL / PostgreSQL</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">PYTHON</span>
-                        <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">NODE.JS</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">GOLANG</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">KOTLIN</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">DOCKER & KUBERNETES</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">INFRASTRUCTURE AS CODE-IAC</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">BASH SCRIPTING</span>
-			<span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-700">RABBIT MQ</span>
-
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="py-20">
-        <div class="max-w-6xl mx-auto px-4">
-            <h2 class="text-3xl font-bold text-white mb-12 border-l-4 border-blue-500 pl-4">Featured Projects</h2>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                
-                <!-- FlyIndex Project Card -->
-                <div class="bg-gray-800/40 border border-gray-700/60 p-6 rounded-2xl flex flex-col justify-between hover:border-blue-500/50 transition">
-                    <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <span class="text-xs font-semibold uppercase tracking-wider text-blue-400 bg-blue-500/10 px-3 py-1 rounded-full">Hackathon Project</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-white mb-2">FlyIndex</h3>
-                        <p class="text-gray-400 text-sm mb-4 leading-relaxed">
-                            AI-Driven Dynamic Airfare Tracking & CPI Augmentation System. Automatically extracts real-time airfares to modernize national inflation metrics.
-                        </p>
-                        <ul class="text-gray-300 text-xs space-y-2 mb-6">
-                            <li class="flex items-center"><i class="fa-solid fa-check text-blue-400 mr-2"></i> Orchestrated Playwright & Scrapy for dynamic fare extraction.</li>
-                            <li class="flex items-center"><i class="fa-solid fa-check text-blue-400 mr-2"></i> Built Redis/Celery queue for ethical multi-route ingestion.</li>
-                            <li class="flex items-center"><i class="fa-solid fa-check text-blue-400 mr-2"></i> Developed geometric index calculator with REST endpoints via FastAPI.</li>
-                        </ul>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">Python</span>
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">FastAPI</span>
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">Celery</span>
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">Redis</span>
-                    </div>
-                </div>
-
-		 <!-- Smart She Sheild -->
-                <div class="bg-gray-800/40 border border-gray-700/60 p-6 rounded-2xl flex flex-col justify-between hover:border-blue-500/50 transition">
-                    <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <span class="text-xs font-semibold uppercase tracking-wider text-blue-400 bg-blue-500/10 px-3 py-1 rounded-full">Hackathon Project</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-white mb-2">Smart She Sheild</h3>
-                        <p class="text-gray-400 text-sm mb-4 leading-relaxed">
-                            An emergency response mobile concept focused on rapid-trigger safety alerts and location tracking
-                        </p>
-                        <ul class="text-gray-300 text-xs space-y-2 mb-6">
-			    <h1> The Problem</h1>
-                            <li class="flex items-center"><i class="fa-solid fa-check text-blue-400 mr-2"></i> Standard navigation trees fail in emergency scenarios where cognitive load must be zero</li>
-			    <h1>UX Solution</h1>
-                            <li class="flex items-center"><i class="fa-solid fa-check text-blue-400 mr-2"></i> Designed a single-tap activation workflow prioritizing contrast, tap targets, and haptic triggers</li>
-			    <h1> Accessibility</h1>
-                            <li class="flex items-center"><i class="fa-solid fa-check text-blue-400 mr-2"></i> Applied WCAG AAA standards for night mode and built interactive prototype micro-animations in Figma</li>
-                        </ul>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">Product Designer</span>
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">Emergency UX</span>
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">Mobile Concept</span>
-                    </div>
-                </div>
-
-
-                <!-- Hospital & Patient Management System Card -->
-                <div class="bg-gray-800/40 border border-gray-700/60 p-6 rounded-2xl flex flex-col justify-between hover:border-blue-500/50 transition">
-                    <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <span class="text-xs font-semibold uppercase tracking-wider text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full">Full-Stack Application</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-white mb-2">Hospital & Patient Management</h3>
-                        <p class="text-gray-400 text-sm mb-4 leading-relaxed">
-                            Comprehensive healthcare administrative portal designed to manage patient admission records, doctor availability, and billing.
-                        </p>
-                        <ul class="text-gray-300 text-xs space-y-2 mb-6">
-                            <li class="flex items-center"><i class="fa-solid fa-check text-indigo-400 mr-2"></i> Structured normalized MySQL schema for patient histories.</li>
-                            <li class="flex items-center"><i class="fa-solid fa-check text-indigo-400 mr-2"></i> Created role-based dashboards for staff and doctors.</li>
-                            <li class="flex items-center"><i class="fa-solid fa-check text-indigo-400 mr-2"></i> Built automated billing and appointment tracking.</li>
-                        </ul>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">MySQL</span>
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">JavaScript</span>
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">HTML5/CSS3</span>
-                    </div>
-                </div>
-
-                <!-- Notice & Communication System Card -->
-                <div class="bg-gray-800/40 border border-gray-700/60 p-6 rounded-2xl flex flex-col justify-between hover:border-blue-500/50 transition">
-                    <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full">Web Portal</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-white mb-2">Notice & Communication System</h3>
-                        <p class="text-gray-400 text-sm mb-4 leading-relaxed">
-                            Digital broadcast system for educational hubs to eliminate physical paperwork and streamline instant admin announcements.
-                        </p>
-                        <ul class="text-gray-300 text-xs space-y-2 mb-6">
-                            <li class="flex items-center"><i class="fa-solid fa-check text-emerald-400 mr-2"></i> Built secure faculty authentication & authorization rules.</li>
-                            <li class="flex items-center"><i class="fa-solid fa-check text-emerald-400 mr-2"></i> Integrated category tags and instant search indexing.</li>
-                        </ul>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">JavaScript</span>
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">Node.js</span>
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">MySQL</span>
-                    </div>
-                </div>
-
-                <!-- FeedTheNeed Card -->
-                <div class="bg-gray-800/40 border border-gray-700/60 p-6 rounded-2xl flex flex-col justify-between hover:border-blue-500/50 transition">
-                    <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <span class="text-xs font-semibold uppercase tracking-wider text-amber-400 bg-amber-500/10 px-3 py-1 rounded-full">Social Impact</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-white mb-2">FeedTheNeed</h3>
-                        <p class="text-gray-400 text-sm mb-4 leading-relaxed">
-                            Food redistribution platform connecting donors with logistics networks to reduce food wastage.
-                        </p>
-                        <ul class="text-gray-300 text-xs space-y-2 mb-6">
-                            <li class="flex items-center"><i class="fa-solid fa-check text-amber-400 mr-2"></i> Designed core application workflows and donation scheduling.</li>
-                        </ul>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700/50">
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">Python</span>
-                        <span class="text-xs text-gray-400 bg-gray-900 px-2.5 py-1 rounded">Full-Stack</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Work Experience Section -->
-    <section id="experience" class="py-20 bg-gray-800/50">
-        <div class="max-w-6xl mx-auto px-4">
-            <h2 class="text-3xl font-bold text-white mb-12 border-l-4 border-blue-500 pl-4">Work Experience</h2>
-
-            <div class="space-y-8">
-                <!-- Experience Item 1 -->
-                <div class="relative pl-6 border-l-2 border-gray-700">
-                    <div class="absolute -left-2 top-0 w-4 h-4 rounded-full bg-blue-500"></div>
-                    <h3 class="text-xl font-bold text-white">Freelance UI/UX Designer & Web Specialist</h3>
-                    <p class="text-sm text-blue-400 mb-2">2025 – Present</p>
-		    <li>Executed end-to-end design cycles in Figma, translating client goals into low/high-fidelity wireframes and interactive prototypes</li>
-		    <li>Unified third-party services into clean, high-converting landing hubs</li>
-		    <li>Executed end-to-end design cycles in Figma, translating client goals into low/high-fidelity wireframes and interactive prototypes</li>
-
-		    <h3 class="text-xl font-bold text-white">Computer Operator & Data Specialist</h3>
-                    <p class="text-sm text-blue-400 mb-2">1.5 Years</p>
-		    <li>Conducted operational user flow analysis to optimize internal documentation layouts and data retrieval speeds</li>                   
-                </div>
-
-     <!-- Education Section -->
-    <section id="Education" class="py-20 bg-gray-800/50">
-        <div class="max-w-6xl mx-auto px-4">
-            <h2 class="text-3xl font-bold text-white mb-12 border-l-4 border-blue-500 pl-4">Education</h2>
-
-            <div class="space-y-8">
-                <!-- Experience Item 1 -->
-                <div class="relative pl-6 border-l-2 border-gray-700">
-                    <div class="absolute -left-2 top-0 w-4 h-4 rounded-full bg-blue-500"></div>
-                    <h3 class="text-xl font-bold text-white">B.Tech in Computer Science & Engineering (Expected 2028)</h3>
-                    <p class="text-sm text-blue-400 mb-2">SRMS College of Engineering, Technology & Research (CET&R), Bareilly</p>
-
-		    <h3 class="text-xl font-bold text-white">Diploma in Electronics Engineering in 2023</h3>
-                    <p class="text-sm text-blue-400 mb-2">Government Polytechnic, College, Pilibhit</p>
-
-		    <h3 class="text-xl font-bold text-white">12th Completed from PCM in 2021</h3>
-                    <p class="text-sm text-blue-400 mb-2">hirongilal Virendra Pal Saraswati Vidya Mandir Inter College, pilibhit</p>
-		    
-		    <h3 class="text-xl font-bold text-white">10th Completed in 2017</h3>
-                    <p class="text-sm text-blue-400 mb-2">Ben Hur Public School, Pilibhit</p>
-		          
-                </div>
-
-		    
-                
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-20">
-        <div class="max-w-4xl mx-auto px-4 text-center">
-            <h2 class="text-3xl font-bold text-white mb-4">Let's Connect</h2>
-            <p class="text-gray-400 mb-8">
-                I'm always open to discussing web development projects, technical collaborations, or hackathon opportunities.
-            </p>
-
-            <div class="flex flex-col md:flex-row justify-center items-center gap-6 mb-12">
-                <a href="mailto:Vidhansaxena480@gmail.com" class="flex items-center gap-3 bg-gray-800 border border-gray-700 px-6 py-4 rounded-xl text-gray-200 hover:border-blue-500 transition">
-                    <i class="fa-solid fa-envelope text-blue-400 text-lg"></i>
-                    <span>Vidhansaxena480@gmail.com</span>
-                </a>
-                <a href="tel:7017164192" class="flex items-center gap-3 bg-gray-800 border border-gray-700 px-6 py-4 rounded-xl text-gray-200 hover:border-blue-500 transition">
-                    <i class="fa-solid fa-phone text-blue-400 text-lg"></i>
-                    <span>+91-7017164192</span>
-                </a>
-            </div>
-
-            <p class="text-xs text-gray-500">📍 Pilibhit, Uttar Pradesh, India</p>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="border-t border-gray-800 py-6 text-center text-xs text-gray-500">
-        <p>&copy; 2026 Vidhan Saxena. Built with HTML & Tailwind CSS.</p>
-    </footer>
-
-</body>
-</html>
+<section id="about"><div class="wrap"><div class="heading"><div class="kicker">Introduction</div><h2>About Me</h2></div><div class="about"><div><p>I am a Computer Science Engineering student and freelance frontend developer with hands-on experience in building responsive interfaces, integrating REST APIs, working with databases and exploring data analytics.</p><p>Through internships in Full Stack Java development, AI/ML and Power BI analytics, along with hackathon and academic projects, I have developed a practical approach to problem-solving, testing, debugging and technical documentation.</p><p>I am looking for an opportunity to contribute to an engineering team, learn from experienced professionals and build useful, maintainable software.</p></div><div class="note"><strong>What I bring</strong><p>Frontend development · Backend APIs · Database design · Data analysis · Testing & debugging · Team collaboration · Technical documentation</p><strong>Career goal</strong><p>To grow as a full-stack engineer and contribute to impactful products in a professional development environment.</p></div></div></div></section>
+<section id="skills"><div class="wrap"><div class="heading"><div class="kicker">My toolkit</div><h2>Technical Skills</h2><p>Technologies and tools listed in my academic, internship and project experience.</p></div><div class="skills">
+<div class="skill"><h3>Programming</h3><p>Python, Java, JavaScript, C, C++, SQL</p></div>
+<div class="skill"><h3>Frontend & UI/UX</h3><p>HTML5, CSS3, Responsive Web Design, Figma, Wireframing, Prototyping</p></div>
+<div class="skill"><h3>Backend & APIs</h3><p>FastAPI, REST APIs, Third-Party API Integration, Redis, Celery</p></div>
+<div class="skill"><h3>Databases</h3><p>MySQL, PostgreSQL, Schema Design, Time-Series Data Modeling</p></div>
+<div class="skill"><h3>Data & Analytics</h3><p>Power BI, Data Cleaning, Data Analysis, Visualization, Dashboards</p></div>
+<div class="skill"><h3>Tools & Quality</h3><p>Git, GitHub, Google Cloud, Playwright, Scrapy, Cross-Browser & Device Testing</p></div>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="heading"><div class="kicker">Selected work</div><h2>Projects</h2><p>Project summaries based on my hands-on academic and hackathon work.</p></div><div class="projects">
+<article class="card"><div class="type">Hackathon project</div><h3>FlyIndex — Airfare Tracking & CPI Augmentation</h3><p>Developed a backend data-ingestion layer to collect and process airfare data. Designed asynchronous background processing and a data model for time-series metrics and trend-analysis dashboard concepts.</p><div class="chips"><span>FastAPI</span><span>Playwright</span><span>Scrapy</span><span>Redis</span><span>Celery</span></div></article>
+<article class="card"><div class="type">Hackathon project</div><h3>NexusSOP — Evidence-First SOP Assistant</h3><p>Built a FastAPI backend for an evidence-first Standard Operating Procedure assistant and prepared and presented the technical pitch for the judges’ second round.</p><div class="chips"><span>Python</span><span>FastAPI</span><span>REST APIs</span></div></article>
+<article class="card"><div class="type">Academic project</div><h3>FeedTheNeed — Smart Food Redistribution</h3><p>Developed a platform concept connecting surplus-food donors with distribution networks, with structured workflows for inventory tracking and donation scheduling.</p><div class="chips"><span>Python</span><span>MySQL</span><span>Data workflows</span></div></article>
+</div></div></section>
+<section id="experience"><div class="wrap"><div class="heading"><div class="kicker">Where I've learned</div><h2>Experience & Internships</h2></div><div class="timeline">
+<div class="entry"><h3>Freelance Frontend Developer & UI/UX Designer</h3><div class="meta">Self-employed · 2025 – Present</div><ul><li>Develop responsive web interfaces using HTML, CSS and JavaScript.</li><li>Integrate third-party REST APIs and test across desktop and mobile devices.</li><li>Create user journeys, wireframes and prototypes in Figma; improve features using client feedback.</li></ul></div>
+<div class="entry"><h3>Full Stack Java Developer Intern</h3><div class="meta">The Skybrisk</div><p>Worked on full-stack web application features, tested and debugged modules, and documented development work with the team.</p></div>
+<div class="entry"><h3>AI/ML Intern</h3><div class="meta">Labmentix</div><p>Applied Python and machine-learning techniques to practical assignments; prepared, cleaned and analyzed data for model training and evaluation.</p></div>
+<div class="entry"><h3>Power BI Data Analytics Intern</h3><div class="meta">Elite Intern · Hybrid</div><p>Built dashboards and reports, cleaned datasets and analyzed data to highlight trends and support data-driven decisions.</p></div>
+<div class="entry"><h3>Intern</h3><div class="meta">CoriZO</div><p>Contributed to assigned project tasks and gained hands-on experience working in a team environment.</p></div>
+<div class="entry"><h3>Computer Operator & Data Operations Specialist</h3><div class="meta">1.5 years</div><p>Maintained digital records and structured file workflows; handled data entry, validation and record organization.</p></div>
+</div></div></section>
+<section id="education"><div class="wrap"><div class="heading"><div class="kicker">Academic background</div><h2>Education</h2></div><div class="education">
+<div class="card"><h3>B.Tech — Computer Science & Engineering</h3><p>SRMS College of Engineering, Technology and Research, Bareilly</p><p>Expected 2028</p></div>
+<div class="card"><h3>Diploma — Electronics Engineering</h3><p>Government Polytechnic College, Pilibhit</p><p>2021 – 2023</p></div>
+<div class="card"><h3>ADCA — Advanced Diploma in Computer Applications</h3><p>Suman Computer Institute, Pilibhit</p><p>Feb 2022 – Feb 2023 · Grade A, First Division (290/400)</p></div>
+</div></div></section>
+<section id="highlights"><div class="wrap"><div class="heading"><div class="kicker">Beyond coursework</div><h2>Certifications & Achievements</h2></div><div class="projects">
+<div class="card"><h3>Training & Workshops</h3><p>Artificial Intelligence Training Program — Naviotech Solution with E-Cell IIT Kharagpur (2026); AI Tools & Claude Workshop — be10x (2026); Google Cloud Hands-on Training (2026); Python Programming Workshop (2025); Web Development Concepts Workshop (2025); Full-Stack Web Development Workshop.</p></div>
+<div class="card"><h3>Hackathons & Competitions</h3><p>SRMS Hackathon 4.0 (MedTech Edition) — Finalist / Shortlisted Team; Build with Bharat 2.0, NIT Delhi — PPT Submission Round; INDUX 5.0 — Certificate of Participation; World Entrepreneurs Day Presentation Competition (2025).</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="kicker">Let's connect</div><h2 style="margin:4px 0">Have an opportunity?</h2><p>I would be glad to discuss full-stack development roles and projects.</p></div><div class="contact-links"><a href="mailto:Vidhansaxena480@gmail.com">Email</a><a href="tel:+917017164192">Call</a><a href="https://linkedin.com/in/vidhan-saxena-001498262" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/vidhansaxena9-crypto" target="_blank" rel="noopener">GitHub ↗</a></div></div></div></section>
+</main><footer>© <span id="year"></span> Vidhan Saxena · Built with HTML & CSS</footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
